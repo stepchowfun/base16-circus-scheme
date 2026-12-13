@@ -18,7 +18,7 @@ tasks:
       apt-get update
       apt-get install --yes curl git php unzip
 
-      # Install Composer (used by base16-builder-php)
+      # Install Composer (used by base16-builder-php).
       curl https://getcomposer.org/installer -LSfs -o /tmp/composer-setup.php
       php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer
 
@@ -51,7 +51,7 @@ tasks:
     output_paths:
       - circus
     command: |
-      # Install the dependencies for base16-builder-php
+      # Install the dependencies for base16-builder-php.
       cd base16-builder-php
       composer install
 
